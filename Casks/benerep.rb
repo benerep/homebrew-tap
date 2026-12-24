@@ -1,9 +1,9 @@
 cask "benerep" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0"
-  sha256 arm:   "232147753595db5fe8203ee3b365ea1fa4c4ea413afeb362d913c936fbff49af",
-         intel: "7b08d9fde6324490ac1d40f1258e0504f7e6baa2e23ad730b2ee3717d301b3f7"
+  version "1.0.1"
+  sha256 arm:   "7c56d83ae080c3e91125b67396c21a804580075e33d13bfbd3b0d2839c69ed53",
+         intel: "eeedde1df82402636ef04e1f40921303ed5eec23c6698b1fb57eaed6c69b8c50"
 
   url "https://github.com/benerep/homebrew-tap/releases/download/v#{version}/BeneRep-#{version}-mac-#{arch}.dmg"
   name "BeneRep"
