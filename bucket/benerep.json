@@ -1,16 +1,16 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Employee benefits field sales, agency CRM, and renewal management desktop app",
   "homepage": "https://www.benerep.com/download",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/benerep/homebrew-tap/releases/download/v1.0.1/BeneRep-1.0.1-win-x64.exe",
-      "hash": "a10762acfa747c576dd883aa0cb7c4278a95dc04d1a14823481e8768a58b1cf7"
+      "url": "https://github.com/benerep/homebrew-tap/releases/download/v1.0.2/BeneRep-1.0.2-win-x64.exe",
+      "hash": "8b4a1e312ac4eaef21c060e683784d69fec3cf3e2ba2df238dc262d08bc69528"
     },
     "arm64": {
-      "url": "https://github.com/benerep/homebrew-tap/releases/download/v1.0.1/BeneRep-1.0.1-win-arm64.exe",
-      "hash": "f9647da9363944849cfe4e84b382fbd47ae73e03c10b4a568f11579a36cdd1e3"
+      "url": "https://github.com/benerep/homebrew-tap/releases/download/v1.0.2/BeneRep-1.0.2-win-arm64.exe",
+      "hash": "4dc140bfab4036579a0c90b4f19a9d499974affcea47b33bd5479ce3f0b6a6c6"
     }
   },
   "installer": {
