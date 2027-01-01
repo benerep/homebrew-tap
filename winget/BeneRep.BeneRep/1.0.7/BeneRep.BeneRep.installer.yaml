@@ -1,0 +1,14 @@
+PackageIdentifier: BeneRep.BeneRep
+PackageVersion: 1.0.7
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/benerep/homebrew-tap/releases/download/v1.0.7/BeneRep-1.0.7-win-x64.exe
+    InstallerSha256: A7A8DE7E80DE90127699E0B9373128168615D59ECDFC935A012BCCAC080EE06F
+  - Architecture: arm64
+    InstallerUrl: https://github.com/benerep/homebrew-tap/releases/download/v1.0.7/BeneRep-1.0.7-win-arm64.exe
+    InstallerSha256: 727848AF5244F58A846952ECE2E5050966FDA578B2899B2EDEB35BDDE5E07B53
+ManifestType: installer
+ManifestVersion: 1.6.0
